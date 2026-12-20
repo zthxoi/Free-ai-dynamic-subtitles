@@ -1,0 +1,6 @@
+# Dependencies for the optional local Whisper implementation
+streamlit>=1.35
+torch
+transformers>=4.40
+accelerate
+pysrt
